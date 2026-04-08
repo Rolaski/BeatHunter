@@ -1,0 +1,407 @@
+{
+  "id": "polski-hip-hop",
+  "name": "Polski Hip-Hop",
+  "icon": "\ud83c\udfa4",
+  "songs": [
+    {
+      "id": "hh-001",
+      "title": "Jestem Bogiem",
+      "artist": "Paktofonika",
+      "youtubeId": "u3HeJFr01T0",
+      "startAt": 10,
+      "duration": 15
+    },
+    {
+      "id": "hh-002",
+      "title": "Kamień z serca",
+      "artist": "Bedoes",
+      "youtubeId": "WFCr2UrLOV8",
+      "startAt": 29,
+      "duration": 15
+    },
+    {
+      "id": "hh-003",
+      "title": "Landlord",
+      "artist": "Otsochodzi & schafter & OKI & Young Igi",
+      "youtubeId": "0AKiE4QT2P0",
+      "startAt": 28,
+      "duration": 15
+    },
+    {
+      "id": "hh-004",
+      "title": "Napad na bankiet",
+      "artist": "Sokół feat. Taco Hemingway, PRO8L3M",
+      "youtubeId": "dIE0HiagwyE",
+      "startAt": 25,
+      "duration": 15
+    },
+    {
+      "id": "hh-005",
+      "title": "Się wjeżdża",
+      "artist": "Włodarz",
+      "youtubeId": "IBNeCoxG1L8",
+      "startAt": 45,
+      "duration": 15
+    },
+    {
+      "id": "hh-006",
+      "title": "30 KMH",
+      "artist": "Kali",
+      "youtubeId": "-ccxOY9btlw",
+      "startAt": 5,
+      "duration": 15
+    },
+    {
+      "id": "hh-007",
+      "title": "Miniówa",
+      "artist": "Kukon",
+      "youtubeId": "ESj1fxCv_gs",
+      "startAt": 5,
+      "duration": 15
+    },
+    {
+      "id": "hh-008",
+      "title": "Robię Yeah",
+      "artist": "Malik Montana feat. K Koke",
+      "youtubeId": "u9sz3_Avmlo",
+      "startAt": 20,
+      "duration": 15
+    },
+    {
+      "id": "hh-009",
+      "title": "SEXOHOLIK",
+      "artist": "Żabson",
+      "youtubeId": "Jq2n3C3f9v8",
+      "startAt": 34,
+      "duration": 15
+    },
+    {
+      "id": "hh-010",
+      "title": "PATOLOVE",
+      "artist": "ZDECHŁY OSA",
+      "youtubeId": "l44moJhbAyc",
+      "startAt": 5,
+      "duration": 15
+    },
+    {
+      "id": "hh-011",
+      "title": "Grill u Gawrona",
+      "artist": "Białas",
+      "youtubeId": "fd7IcuyGAUk",
+      "startAt": 1,
+      "duration": 15
+    },
+        {
+      "id": "hh-012",
+      "title": "4 pory roku",
+      "artist": "QBIK",
+      "youtubeId": "9y8sZ6bZtaA",
+      "startAt": 1,
+      "duration": 15
+    },
+        {
+      "id": "hh-013",
+      "title": "BLUEBERRY",
+      "artist": "Guzior",
+      "youtubeId": "vClqvioJETU",
+      "startAt": 1,
+      "duration": 15
+    },
+        {
+      "id": "hh-014",
+      "title": "@",
+      "artist": "chillwagon",
+      "youtubeId": "m3tLCwv1MNI",
+      "startAt": 1,
+      "duration": 15
+    },
+        {
+      "id": "hh-015",
+      "title": "Kosmita",
+      "artist": "Gedz",
+      "youtubeId": "abvE0Qwyq5A",
+      "startAt": 13,
+      "duration": 15
+    },
+        {
+      "id": "hh-016",
+      "title": "Sicario",
+      "artist": "Słoń feat. Szpaku",
+      "youtubeId": "pE0DdJf-tSo",
+      "startAt": 16,
+      "duration": 15
+    },
+        {
+      "id": "hh-017",
+      "title": "Patointeligencja",
+      "artist": "Mata",
+      "youtubeId": "wTAibxp37vE",
+      "startAt": 6,
+      "duration": 15
+    },
+        {
+      "id": "hh-018",
+      "title": "Na szczycie",
+      "artist": "Grubson",
+      "youtubeId": "6BnT_wkuMBA",
+      "startAt": 10,
+      "duration": 15
+    },
+            {
+      "id": "hh-019",
+      "title": "Język ciała",
+      "artist": "Tymek",
+      "youtubeId": "pImrABc4s58",
+      "startAt": 1,
+      "duration": 15
+    },
+            {
+      "id": "hh-020",
+      "title": "Origami",
+      "artist": "Ronnie Ferrari feat. korweta",
+      "youtubeId": "xNXiuEdujAo",
+      "startAt": 1,
+      "duration": 15
+    },
+            {
+      "id": "hh-021",
+      "title": "Magenta",
+      "artist": "Pezet",
+      "youtubeId": "Cb-gaZHYoLs",
+      "startAt": 1,
+      "duration": 15
+    },
+            {
+      "id": "hh-022",
+      "title": "Intercontinental Bajers",
+      "artist": "Solar & Białas",
+      "youtubeId": "hs5_GR2hZfE",
+      "startAt": 8,
+      "duration": 15
+    },
+            {
+      "id": "hh-023",
+      "title": "Fantazje",
+      "artist": "MIU & Pezet & Bedoes",
+      "youtubeId": "MACm2kA9S64",
+      "startAt": 8,
+      "duration": 15
+    },
+            {
+      "id": "hh-024",
+      "title": "Zakochałem się pod apteką",
+      "artist": "Taco Hemingway",
+      "youtubeId": "8EI_cXZLJRA ",
+      "startAt": 1,
+      "duration": 15
+    },
+            {
+      "id": "hh-025",
+      "title": "Tamagotchi",
+      "artist": "TACONAFIDE",
+      "youtubeId": "odWxQ5eEnfE",
+      "startAt": 1,
+      "duration": 15
+    },
+                {
+      "id": "hh-026",
+      "title": "Bogini",
+      "artist": "Quebonafide",
+      "youtubeId": "gtgpGmqmCP4",
+      "startAt": 38,
+      "duration": 15
+    },
+                {
+      "id": "hh-027",
+      "title": "Ground Zero",
+      "artist": "PRO8L3M",
+      "youtubeId": "blQ4w2nCeJc",
+      "startAt": 1,
+      "duration": 15
+    },
+                {
+      "id": "hh-028",
+      "title": "Nicea",
+      "artist": "PRO8L3M",
+      "youtubeId": "846ml4oPRiU",
+      "startAt": 1,
+      "duration": 15
+    },
+                {
+      "id": "hh-029",
+      "title": "Przebój nocy",
+      "artist": "PRO8L3M",
+      "youtubeId": "r5cCJNUnixg",
+      "startAt": 27,
+      "duration": 15
+    },
+                {
+      "id": "hh-030",
+      "title": "SIRI",
+      "artist": "OKI feat. GEDZ",
+      "youtubeId": "dLg8Fh8yQyQ",
+      "startAt": 1,
+      "duration": 15
+    },
+                {
+      "id": "hh-031",
+      "title": "Nie, nie",
+      "artist": "Otsochodzi",
+      "youtubeId": "kJxtuw-P1uU",
+      "startAt": 5,
+      "duration": 15
+    },
+                {
+      "id": "hh-032",
+      "title": "Mówiłaś",
+      "artist": "Young Igi",
+      "youtubeId": "693Tz-Rli5M",
+      "startAt": 5,
+      "duration": 15
+    },
+                {
+      "id": "hh-033",
+      "title": "Bossman",
+      "artist": "ReTo",
+      "youtubeId": "FNF5ZQAXuXM",
+      "startAt": 30,
+      "duration": 15
+    },
+                    {
+      "id": "hh-034",
+      "title": "Król balu",
+      "artist": "Kizo",
+      "youtubeId": "e-c0U6uQORw",
+      "startAt": 6,
+      "duration": 15
+    },
+                        {
+      "id": "hh-035",
+      "title": "Fitness",
+      "artist": "Kizo",
+      "youtubeId": "I92uNjUEptQ",
+      "startAt": 1,
+      "duration": 15
+    },
+                        {
+      "id": "hh-036",
+      "title": "AMG",
+      "artist": "Avi feat. Louis Villain",
+      "youtubeId": "cipFTmN1LTI",
+      "startAt": 35,
+      "duration": 15
+    },
+                        {
+      "id": "hh-037",
+      "title": "Apollo",
+      "artist": "Avi feat. Louis Villain",
+      "youtubeId": "xIfCyGNn-nA",
+      "startAt": 5,
+      "duration": 15
+    },
+                        {
+      "id": "hh-038",
+      "title": "EBE EBE",
+      "artist": "Rogal DDL",
+      "youtubeId": "AEPvRSCBpNM",
+      "startAt": 17,
+      "duration": 15
+    },
+                        {
+      "id": "hh-039",
+      "title": "ACHTUNG",
+      "artist": "Rów babicze",
+      "youtubeId": "Ra3Cm3Z9kNk",
+      "startAt": 20,
+      "duration": 15
+    },
+                        {
+      "id": "hh-040",
+      "title": "RUW BABICZE",
+      "artist": "Bambi feat. Rów Babicze",
+      "youtubeId": "UKPKtoLinD8",
+      "startAt": 12,
+      "duration": 15
+    },
+                        {
+      "id": "hh-041",
+      "title": "W gorącej wodzie company",
+      "artist": "Bardal",
+      "youtubeId": "WmYMN3zSz70",
+      "startAt": 11,
+      "duration": 15
+    },
+                        {
+      "id": "hh-042",
+      "title": "Paprykarz",
+      "artist": "Major & Matheo",
+      "youtubeId": "4mDFJTRhRQ8",
+      "startAt": 7,
+      "duration": 15
+    },
+                        {
+      "id": "hh-043",
+      "title": "Casablanca",
+      "artist": "BLACHA",
+      "youtubeId": "Zoa0Ho2HW9E",
+      "startAt": 1,
+      "duration": 15
+    },
+                        {
+      "id": "hh-044",
+      "title": "Mademoiselle ",
+      "artist": "BLACHA",
+      "youtubeId": "YWjMAWrwpc0",
+      "startAt": 1,
+      "duration": 15
+    },
+                        {
+      "id": "hh-045",
+      "title": "Jakie to uczucie?",
+      "artist": "OKI",
+      "youtubeId": "AC5jjDHDg28",
+      "startAt": 1,
+      "duration": 15
+    },
+                        {
+      "id": "hh-046",
+      "title": "California",
+      "artist": "White 2115",
+      "youtubeId": "1WBFpkEBnN4",
+      "startAt": 1,
+      "duration": 15
+    },
+                        {
+      "id": "hh-047",
+      "title": "Noc",
+      "artist": "White 2115",
+      "youtubeId": "uiwxGvM-7VM",
+      "startAt": 1,
+      "duration": 15
+    },
+                        {
+      "id": "hh-048",
+      "title": "VOGUE",
+      "artist": "Bedoes & Lanek",
+      "youtubeId": "74awmTEOSOs",
+      "startAt": 3,
+      "duration": 15
+    },
+                        {
+      "id": "hh-049",
+      "title": "Eldorado",
+      "artist": "Deemz & Bedoes & PlanBe ",
+      "youtubeId": "Od6Y--1jrKY",
+      "startAt": 3,
+      "duration": 15
+    },
+                        {
+      "id": "hh-050",
+      "title": "Hot Coffee",
+      "artist": "schafter",
+      "youtubeId": "T0NZsM6XA88",
+      "startAt": 18,
+      "duration": 15
+    }
+  ]
+}

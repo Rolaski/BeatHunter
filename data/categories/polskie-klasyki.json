@@ -1,0 +1,495 @@
+{
+  "id": "polskie-klasyki",
+  "name": "Polskie Klasyki",
+  "icon": "\ud83c\udfb5",
+  "songs": [
+    {
+      "id": "pk-001",
+      "title": "Jolka Jolka ",
+      "artist": "Budka Suflera",
+      "youtubeId": "fYKfvvwsoAY",
+      "startAt": 1,
+      "duration": 15
+    },
+    {
+      "id": "pk-002",
+      "title": "Na zawsze i na wieczność",
+      "artist": "Wilki",
+      "youtubeId": "KluzKnEapkA",
+      "startAt": 5,
+      "duration": 15
+    },
+    {
+      "id": "pk-003",
+      "title": "Kryzysowa narzeczona",
+      "artist": "Lady Pank",
+      "youtubeId": "SPnEpzUy2V4",
+      "startAt": 12,
+      "duration": 15
+    },
+    {
+      "id": "pk-004",
+      "title": "Wehikuł czasu",
+      "artist": "Dżem",
+      "youtubeId": "XWcqFbMUAb4",
+      "startAt": 22,
+      "duration": 15
+    },
+    {
+      "id": "pk-005",
+      "title": "Baśka",
+      "artist": "Wilki",
+      "youtubeId": "SCIvOsw0O-M",
+      "startAt": 15,
+      "duration": 15
+    },
+    {
+      "id": "pk-006",
+      "title": "Dzieci wybiegły",
+      "artist": "Elektryczne gitary",
+      "youtubeId": "q4EM1jSg92k",
+      "startAt": 1,
+      "duration": 15
+    },
+    {
+      "id": "pk-007",
+      "title": "Rudy się żeni",
+      "artist": "Big cyc",
+      "youtubeId": "1RW_SnBeB8g",
+      "startAt": 10,
+      "duration": 15
+    },
+    {
+      "id": "pk-008",
+      "title": "Jak anioła głos",
+      "artist": "FEEL",
+      "youtubeId": "_d-bEM88LlM",
+      "startAt": 20,
+      "duration": 15
+    },
+    {
+      "id": "pk-009",
+      "title": "Ewelina Lisowska",
+      "artist": "W stronę słońca",
+      "youtubeId": "pb-I8Uxzmgk",
+      "startAt": 5,
+      "duration": 15
+    },
+    {
+      "id": "pk-010",
+      "title": "Napraw",
+      "artist": "LemON",
+      "youtubeId": "9GQqF8Q7wQY",
+      "startAt": 18,
+      "duration": 15
+    },
+        {
+      "id": "pk-011",
+      "title": "Pokolenie",
+      "artist": "Kombii",
+      "youtubeId": "h7ES_rO9bFM",
+      "startAt": 15,
+      "duration": 15
+    },
+        {
+      "id": "pk-012",
+      "title": "Zanim pójdę",
+      "artist": "HAPPYSAD",
+      "youtubeId": "iv9Z0dnjMzE",
+      "startAt": 3,
+      "duration": 15
+    },
+        {
+      "id": "pk-013",
+      "title": "Scenariusz dla moich sąsiadów",
+      "artist": "Myslovitz",
+      "youtubeId": "R8UcprQgonc",
+      "startAt": 20,
+      "duration": 15
+    },
+        {
+      "id": "pk-014",
+      "title": "Łzy",
+      "artist": "Agnieszka",
+      "youtubeId": "nK4zxU8XDtE",
+      "startAt": 12,
+      "duration": 15
+    },
+        {
+      "id": "pk-015",
+      "title": "Nie daj się",
+      "artist": "Doda",
+      "youtubeId": "r6y1INYz7HE",
+      "startAt": 33,
+      "duration": 15
+    },
+        {
+      "id": "pk-016",
+      "title": "Zamki na piasku",
+      "artist": "Lady Pank",
+      "youtubeId": "IWnnhRNUOMQ",
+      "startAt": 17,
+      "duration": 15
+    },
+        {
+      "id": "pk-017",
+      "title": "Symetryczno liryczna",
+      "artist": "Enej",
+      "youtubeId": "eTJPQ4TW4Jw",
+      "startAt": 18,
+      "duration": 15
+    },
+        {
+      "id": "pk-018",
+      "title": "Kamień z napisem LOVE",
+      "artist": "Enej",
+      "youtubeId": "vBj5P71Mci4",
+      "startAt": 10,
+      "duration": 15
+    },
+        {
+      "id": "pk-019",
+      "title": "Barcelona",
+      "artist": "Pectus",
+      "youtubeId": "jrJdGIJWfjE",
+      "startAt": 10,
+      "duration": 15
+    },
+        {
+      "id": "pk-020",
+      "title": "Mój przyjacielu",
+      "artist": "Krzysztof Krawczyk",
+      "youtubeId": "UhqaHD1hCJc",
+      "startAt": 5,
+      "duration": 15
+    },
+        {
+      "id": "pk-021",
+      "title": "Nie daj życiu się",
+      "artist": "AFTER PARTY",
+      "youtubeId": "sLufPIeOVqg",
+      "startAt": 50,
+      "duration": 15
+    },
+            {
+      "id": "pk-021",
+      "title": "Nie daj życiu się",
+      "artist": "AFTER PARTY",
+      "youtubeId": "sLufPIeOVqg",
+      "startAt": 50,
+      "duration": 15
+    },
+            {
+      "id": "pk-022",
+      "title": "Żono moja",
+      "artist": "Masters",
+      "youtubeId": "J8t9d4TIVHQ",
+      "startAt": 15,
+      "duration": 15
+    },
+            {
+      "id": "pk-023",
+      "title": "Nie daj życiu się",
+      "artist": "Donatan Cleo",
+      "youtubeId": "rr1DSgjhRqE",
+      "startAt": 48,
+      "duration": 15
+    },
+            {
+      "id": "pk-024",
+      "title": "Bałkanica",
+      "artist": "Piersi",
+      "youtubeId": "Pqaxe5o2Apo",
+      "startAt": 14,
+      "duration": 15
+    },
+            {
+      "id": "pk-025",
+      "title": "Ona tańczy dla mnie",
+      "artist": "WEEKEND",
+      "youtubeId": "JvxG3zl_WhU",
+      "startAt": 10,
+      "duration": 15
+    },
+            {
+      "id": "pk-027",
+      "title": "Sexualna",
+      "artist": "Mirami",
+      "youtubeId": "f08IwbowGF4",
+      "startAt": 46,
+      "duration": 15
+    },
+            {
+      "id": "pk-028",
+      "title": "Miłość w Zakopanem",
+      "artist": "Sławomir",
+      "youtubeId": "n2hJA78YuWw",
+      "startAt": 25,
+      "duration": 15
+    },
+            {
+      "id": "pk-029",
+      "title": "Makumba",
+      "artist": "Big Cyc",
+      "youtubeId": "EAexp0w3H3c",
+      "startAt": 1,
+      "duration": 15
+    },
+            {
+      "id": "pk-030",
+      "title": "Ściernisko",
+      "artist": "Golec uorkiestra",
+      "youtubeId": "yrJ_lzYGJdg",
+      "startAt": 3,
+      "duration": 15
+    },
+            {
+      "id": "pk-031",
+      "title": "Dla mnie masz stajla",
+      "artist": "Trzeci wymiar",
+      "youtubeId": "xQvtaMtrXfk",
+      "startAt": 15,
+      "duration": 15
+    },
+            {
+      "id": "pk-032",
+      "title": "Zawsze z tobą chciałbym być",
+      "artist": "Ich troje",
+      "youtubeId": "o-sHKdKLyJs",
+      "startAt": 40,
+      "duration": 15
+    },
+                {
+      "id": "pk-033",
+      "title": "Cztery osiemnastki",
+      "artist": "Tomasz Niecik",
+      "youtubeId": "CjKDFW53jbE",
+      "startAt": 10,
+      "duration": 15
+    },
+                {
+      "id": "pk-034",
+      "title": "Jesteś zajebista",
+      "artist": "WEEKEND",
+      "youtubeId": "qTI-OniHrOk",
+      "startAt": 15,
+      "duration": 15
+    },
+                {
+      "id": "pk-035",
+      "title": "Byłaś dla mnie wszystkim",
+      "artist": "Poparzeni kawą trzy",
+      "youtubeId": "bRircB2hwSU",
+      "startAt": 10,
+      "duration": 15
+    },
+                {
+      "id": "pk-036",
+      "title": "Prawy do lewego",
+      "artist": "Kayah & Goran Bergovic",
+      "youtubeId": "cKF2GjRAUtE",
+      "startAt": 60,
+      "duration": 15
+    },
+                {
+      "id": "pk-037",
+      "title": "Czerwone korale",
+      "artist": "Brathanki",
+      "youtubeId": "SG8B4DT6ud8",
+      "startAt": 20,
+      "duration": 15
+    },
+                {
+      "id": "pk-038",
+      "title": "Czy ten pan i pani",
+      "artist": "Ania wyszkoni",
+      "youtubeId": "zXIQpALsqYY",
+      "startAt": 33,
+      "duration": 15
+    },
+                {
+      "id": "pk-039",
+      "title": "Tamta dziewczyna",
+      "artist": "Sylwia Grzeszczak",
+      "youtubeId": "M5UqFj-uk78",
+      "startAt": 11,
+      "duration": 15
+    },
+                {
+      "id": "pk-040",
+      "title": "Przez twe oczy zielone",
+      "artist": "Akcent",
+      "youtubeId": "cxtnot8lY4U",
+      "startAt": 24,
+      "duration": 15
+    },
+                {
+      "id": "pk-041",
+      "title": "To co nam było",
+      "artist": "RED LIPS",
+      "youtubeId": "M-6Bj5GmUH4",
+      "startAt": 6,
+      "duration": 15
+    },
+                {
+      "id": "pk-042",
+      "title": "Miód malina",
+      "artist": "Mig",
+      "youtubeId": "vwCWwZetRaI",
+      "startAt": 2,
+      "duration": 15
+    },
+                {
+      "id": "pk-043",
+      "title": "Nie mogę cię zapomnieć",
+      "artist": "Agnieszka Chylińska",
+      "youtubeId": "yOZ7Q_ixifY",
+      "startAt": 48,
+      "duration": 15
+    },
+                {
+      "id": "pk-044",
+      "title": "Królowa łez",
+      "artist": "Agnieszka Chylińska",
+      "youtubeId": "IrH_7r53EKY",
+      "startAt": 15,
+      "duration": 15
+    },
+                {
+      "id": "pk-045",
+      "title": "Otwieram wino",
+      "artist": "Sidney Polak",
+      "youtubeId": "b16vSZMJ13k",
+      "startAt": 15,
+      "duration": 15
+    },
+                {
+      "id": "pk-046",
+      "title": "Zabiłeś te miłość",
+      "artist": "Patty",
+      "youtubeId": "hjUtDjcej2s",
+      "startAt": 5,
+      "duration": 15
+    },
+                {
+      "id": "pk-047",
+      "title": "Co z nami będzie",
+      "artist": "Sylwia Grzeszczak & Liber",
+      "youtubeId": "fgpRTeKGl20",
+      "startAt": 2,
+      "duration": 15
+    },
+                {
+      "id": "pk-048",
+      "title": "Miliony monet",
+      "artist": "Mrozu",
+      "youtubeId": "NHTTdk58z7g",
+      "startAt": 1,
+      "duration": 15
+    },
+                {
+      "id": "pk-049",
+      "title": "Ewakuacja",
+      "artist": "Ewa Farna",
+      "youtubeId": "crDL5Gcn0Rs",
+      "startAt": 5,
+      "duration": 15
+    },
+                {
+      "id": "pk-050",
+      "title": "Chcę tu zostać",
+      "artist": "Farba",
+      "youtubeId": "yihUfPJ_WiY",
+      "startAt": 45,
+      "duration": 15
+    },
+                {
+      "id": "pk-051",
+      "title": "Prawdziwe powietrze",
+      "artist": "Loka",
+      "youtubeId": "NXdM9HzIlMU",
+      "startAt": 5,
+      "duration": 15
+    },
+                {
+      "id": "pk-052",
+      "title": "Kocham cię kochanie moje",
+      "artist": "Maanam",
+      "youtubeId": "9qRbjK4KPFc",
+      "startAt": 15,
+      "duration": 15
+    },
+                {
+      "id": "pk-053",
+      "title": "W dzień gorącego lata",
+      "artist": "Big Day",
+      "youtubeId": "VG9H8p44tqU",
+      "startAt": 10,
+      "duration": 15
+    },
+                {
+      "id": "pk-054",
+      "title": "Małe rzeczy",
+      "artist": "Sylwia Grzeszczak",
+      "youtubeId": "87Q5PEjmrCU",
+      "startAt": 10,
+      "duration": 15
+    },
+                {
+      "id": "pk-055",
+      "title": "Jej czarne oczy",
+      "artist": "Ivan & Delfin",
+      "youtubeId": "v5da1dgos7I",
+      "startAt": 1,
+      "duration": 15
+    },
+                {
+      "id": "pk-056",
+      "title": "Ważne",
+      "artist": "Mezo & Tabb & Kasia Wilk",
+      "youtubeId": "N2yRRgFUhxA",
+      "startAt": 10,
+      "duration": 15
+    },
+                {
+      "id": "pk-057",
+      "title": "Jak zapomnieć",
+      "artist": "Jeden Osiem L",
+      "youtubeId": "bvgXQ5P4oms",
+      "startAt": 1,
+      "duration": 15
+    },
+                {
+      "id": "pk-058",
+      "title": "Iza z matiza",
+      "artist": "Diley",
+      "youtubeId": "2qS04WvN6fY",
+      "startAt": 1,
+      "duration": 15
+    },
+                {
+      "id": "pk-059",
+      "title": "Hi-Fi",
+      "artist": "Wanda i Banda",
+      "youtubeId": "WK49PnAmxdI",
+      "startAt": 30,
+      "duration": 15
+    },
+                {
+      "id": "pk-060",
+      "title": "Dni, których nie znamy",
+      "artist": "Marek Grechuta",
+      "youtubeId": "YU9auGzQm-I",
+      "startAt": 1,
+      "duration": 15
+    },
+                {
+      "id": "pk-061",
+      "title": "Gdy nie ma dzieci w domu",
+      "artist": "KULT",
+      "youtubeId": "yAPEWaztUNA",
+      "startAt": 1,
+      "duration": 15
+    }
+  ]
+}

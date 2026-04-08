@@ -1,0 +1,287 @@
+{
+  "id": "rock",
+  "name": "Rock",
+  "icon": "🎸",
+  "songs": [
+    {
+      "id": "rk-001",
+      "title": "One",
+      "artist": "Mettalica",
+      "youtubeId": "apK2jCrfnsk",
+      "startAt": 285,
+      "duration": 15
+    },
+    {
+      "id": "rk-002",
+      "title": "Smells Like Teen Spirit",
+      "artist": "Nirvana",
+      "youtubeId": "hTWKbfoikeg",
+      "startAt": 20,
+      "duration": 15
+    },
+    {
+      "id": "rk-003",
+      "title": "Thunderstruck",
+      "artist": "AC/DC",
+      "youtubeId": "mBksMIl9Kf0",
+      "startAt": 2,
+      "duration": 15
+    },
+    {
+      "id": "rk-004",
+      "title": "Highway to Hell",
+      "artist": "AC/DC",
+      "youtubeId": "zi60ZrJj34M",
+      "startAt": 5,
+      "duration": 15
+    },
+    {
+      "id": "rk-005",
+      "title": "Enter Sandman",
+      "artist": "Mettalica",
+      "youtubeId": "XZuM4zFg-60",
+      "startAt": 60,
+      "duration": 15
+    },
+    {
+      "id": "rk-006",
+      "title": "Paranoid",
+      "artist": "Black Sabbath",
+      "youtubeId": "BOTIIw76qiE",
+      "startAt": 2,
+      "duration": 15
+    },
+    {
+      "id": "rk-007",
+      "title": "Creep",
+      "artist": "Radiohead",
+      "youtubeId": "XFkzRNyygfk",
+      "startAt": 5,
+      "duration": 15
+    },
+    {
+      "id": "rk-008",
+      "title": "Iron Man",
+      "artist": "Black Sabbath",
+      "youtubeId": "b3-QqGVt-tM",
+      "startAt": 4,
+      "duration": 15
+    },
+    {
+      "id": "rk-009",
+      "title": "I was made for lovin' you",
+      "artist": "KISS",
+      "youtubeId": "12fJAnaif34",
+      "startAt": 5,
+      "duration": 15
+    },
+    {
+      "id": "rk-010",
+      "title": "No More Tears",
+      "artist": "Ozzy Osbourne",
+      "youtubeId": "5foQanhdArA",
+      "startAt": 45,
+      "duration": 15
+    },
+    {
+      "id": "0e5fa4a0",
+      "title": "For Whom the Bells Tolls",
+      "artist": "Mettalica",
+      "youtubeId": "B15S0lZ3Dao",
+      "startAt": 120,
+      "duration": 15
+    },
+    {
+      "id": "c6b3c319",
+      "title": "Somewhere I Belong",
+      "artist": "Linkin Park",
+      "youtubeId": "GEGieUB4b3c",
+      "startAt": 22,
+      "duration": 15
+    },
+    {
+      "id": "ca7107bc",
+      "title": "One step closer",
+      "artist": "Linkin Park",
+      "youtubeId": "sKtl7-_6AjE",
+      "startAt": 9,
+      "duration": 15
+    },
+    {
+      "id": "0ec80560",
+      "title": "Animal I have become",
+      "artist": "Three Days Grace",
+      "youtubeId": "xqds0B_meys",
+      "startAt": 10,
+      "duration": 15
+    },
+    {
+      "id": "ddb15902",
+      "title": "I Hate Everything about you",
+      "artist": "Three Days Grace",
+      "youtubeId": "d8ekz_CSBVg",
+      "startAt": 1,
+      "duration": 15
+    },
+    {
+      "id": "a9239075",
+      "title": "Take a look around",
+      "artist": "Linkin Park",
+      "youtubeId": "wwRnWoXVwhE",
+      "startAt": 80,
+      "duration": 15
+    },
+    {
+      "id": "49d520fe",
+      "title": "Time of dying",
+      "artist": "Three Days Grace",
+      "youtubeId": "IeXg2HgO_Ns",
+      "startAt": 5,
+      "duration": 15
+    },
+    {
+      "id": "b30d922e",
+      "title": "Faint",
+      "artist": "Linkin Park",
+      "youtubeId": "NU61CbO9u6o",
+      "startAt": 8,
+      "duration": 15
+    },
+    {
+      "id": "f74569e8",
+      "title": "Rollin'",
+      "artist": "Limp Bizkit",
+      "youtubeId": "RYnFIRc0k6E",
+      "startAt": 25,
+      "duration": 15
+    },
+    {
+      "id": "c91888c4",
+      "title": "Break Stuff",
+      "artist": "Limp Bizkit",
+      "youtubeId": "ZpUYjpKg9KY",
+      "startAt": 2,
+      "duration": 15
+    },
+    {
+      "id": "c6d41078",
+      "title": "How You Remind Me",
+      "artist": "Nickelback",
+      "youtubeId": "1cQh1ccqu8M",
+      "startAt": 6,
+      "duration": 15
+    },
+    {
+      "id": "6f7653fc",
+      "title": "Duality",
+      "artist": "Slipknot",
+      "youtubeId": "6fVE8kSM43I",
+      "startAt": 10,
+      "duration": 15
+    },
+    {
+      "id": "42adf1b3",
+      "title": "Down with the Sickness",
+      "artist": "Disturbed",
+      "youtubeId": "aEx8XyOvmnM",
+      "startAt": 1,
+      "duration": 15
+    },
+    {
+      "id": "2f02ebdd",
+      "title": "Fuel",
+      "artist": "Mettalica",
+      "youtubeId": "PvF9PAxe5Ng",
+      "startAt": 7,
+      "duration": 15
+    },
+    {
+      "id": "3eb25a48",
+      "title": "Bleed It Out",
+      "artist": "Linkin Park",
+      "youtubeId": "bSwzZoLCoZ0",
+      "startAt": 4,
+      "duration": 15
+    },
+    {
+      "id": "4a295c66",
+      "title": "Aerials",
+      "artist": "System Of A Down",
+      "youtubeId": "zk62uUqcNyo",
+      "startAt": 10,
+      "duration": 15
+    },
+    {
+      "id": "93ab9b31",
+      "title": "Toxicity",
+      "artist": "System Of A Down",
+      "youtubeId": "iywaBOMvYLI",
+      "startAt": 5,
+      "duration": 15
+    },
+    {
+      "id": "adf6d565",
+      "title": "Chop Suey!",
+      "artist": "System Of A Down",
+      "youtubeId": "CSvFpBOe8eY",
+      "startAt": 6,
+      "duration": 15
+    },
+    {
+      "id": "2ccc1a97",
+      "title": "Dragula",
+      "artist": "Rob Zombie",
+      "youtubeId": "EqQuihD0hoI",
+      "startAt": 5,
+      "duration": 15
+    },
+    {
+      "id": "95be1283",
+      "title": "Superbeast",
+      "artist": "Rob Zombie",
+      "youtubeId": "uHBtpqbOKXk",
+      "startAt": 10,
+      "duration": 15
+    },
+    {
+      "id": "52e78cbd",
+      "title": "Sweet Child O' Mine",
+      "artist": "Guns N' Roses",
+      "youtubeId": "1w7OgIMMRc4",
+      "startAt": 20,
+      "duration": 15
+    },
+    {
+      "id": "29636d3a",
+      "title": "Come As You Are",
+      "artist": "Nirvana",
+      "youtubeId": "vabnZ9-ex7o",
+      "startAt": 12,
+      "duration": 15
+    },
+    {
+      "id": "e8480c60",
+      "title": "Paint It, Black",
+      "artist": "The Rolling Stones",
+      "youtubeId": "O4irXQhgMqg",
+      "startAt": 5,
+      "duration": 15
+    },
+    {
+      "id": "89e83094",
+      "title": "Immigrant Song",
+      "artist": "Led Zeppelin",
+      "youtubeId": "y8OtzJtp-EM",
+      "startAt": 7,
+      "duration": 15
+    },
+    {
+      "id": "45621303",
+      "title": "Welcome To The Jungle",
+      "artist": "Guns N' Roses",
+      "youtubeId": "o1tj2zJ2Wvg",
+      "startAt": 35,
+      "duration": 15
+    }
+  ]
+}
