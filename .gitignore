@@ -1,3 +1,8 @@
 .idea/
 .venv
 .claude
+/backend/__pycache__
+/backend/api/__pycache__
+/backend/game/__pycache__
+/backend/game/modes/__pycache__
+/backend/services/__pycache__
